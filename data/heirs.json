@@ -1,0 +1,118 @@
+{
+    "husband": {
+        "label": "Husband",
+        "qualification": "Must be legally married. Secret or undocumented marriages are not eligible."
+    },
+    "wife": {
+        "label": "Wife",
+        "qualification": "Multiple wives are eligible. Secret or undocumented marriages are not eligible. A divorced wife is eligible if iddah period has not yet completed."
+    },
+    "son": {
+        "label": "Son",
+        "qualification": "Adopted son, step-son, or illegitimate son is not eligible."
+    },
+    "daughter": {
+        "label": "Daughter",
+        "qualification": "Adopted daughter, step-daughter, or illegitimate daughter is not eligible."
+    },
+    "son_son": {
+        "label": "Grandson",
+        "qualification": "Only son's sons are eligible. Daughter's sons are not eligible."
+    },
+    "son_daughter": {
+        "label": "Granddaughter",
+        "qualification": "Only son's daughters are eligible. Daughter's daughters are not eligible."
+    },
+    "father": {
+        "label": "Father",
+        "qualification": "Illegitimate father, or step-father is not eligible."
+    },
+    "mother": {
+        "label": "Mother",
+        "qualification": "Illegitimate mother, or step-mother is not eligible."
+    },
+    "father_father": {
+        "label": "Grandfather",
+        "qualification": "Only father's father is eligible. Mother's father is not eligible."
+    },
+    "father_mother": {
+        "label": "Paternal Grandmother",
+        "qualification": "Father's mother is eligible."
+    },
+    "mother_mother": {
+        "label": "Maternal Grandmother",
+        "qualification": "Mother's mother is eligible."
+    },
+    "full_brother": {
+        "label": "Full Brother",
+        "qualification": "Brothers who share the same father and the mother with the deceased."
+    },
+    "full_sister": {
+        "label": "Full Sister",
+        "qualification": "Sisters who share the same father and the mother with the deceased."
+    },
+    "paternal_brother": {
+        "label": "Paternal Brother",
+        "qualification": "Brothers who share the same father, but a different mother."
+    },
+    "paternal_sister": {
+        "label": "Paternal Sister",
+        "qualification": "Sisters who share the same father, but a different mother."
+    },
+    "maternal_brother": {
+        "label": "Maternal Brother",
+        "qualification": "Brothers who share the same mother, but a different father."
+    },
+    "maternal_sister": {
+        "label": "Maternal Sister",
+        "qualification": "Sisters who share the same mother, but a different father."
+    },
+    "full_brother_son": {
+        "label": "Full Nephew",
+        "qualification": "Only brother's son is eligible. Sister's son is not eligible."
+    },
+    "paternal_brother_son": {
+        "label": "Paternal Nephew",
+        "qualification": "Only paternal brother's son is eligible. Paternal brother's daughter is not eligible."
+    },
+    "full_brother_son_son": {
+        "label": "Full Nephew’s Son",
+        "qualification": "Full brother's son's son."
+    },
+    "paternal_brother_son_son": {
+        "label": "Paternal Nephew’s Son",
+        "qualification": "Paternal brother's son's son."
+    },
+    "full_paternal_uncle": {
+        "label": "Full Paternal Uncle",
+        "qualification": "Father's full brother."
+    },
+    "paternal_paternal_uncle": {
+        "label": "Paternal Paternal Uncle",
+        "qualification": "Father's paternal brother."
+    },
+    "full_cousin": {
+        "label": "Full Cousin",
+        "qualification": "Father's full brother's son."
+    },
+    "paternal_cousin": {
+        "label": "Paternal Cousin",
+        "qualification": "Father's paternal brother's son."
+    },
+    "full_cousin_son": {
+        "label": "Full Cousin’s Son",
+        "qualification": "Father's full brother's son's son."
+    },
+    "paternal_cousin_son": {
+        "label": "Paternal Cousin’s Son",
+        "qualification": "Father's paternal brother's son's son."
+    },
+    "full_cousin_son_son": {
+        "label": "Full Cousin’s Grandson",
+        "qualification": "Father's full brother's son's son's son."
+    },
+    "paternal_cousin_son_son": {
+        "label": "Paternal Cousin's Grandson",
+        "qualification": "Father's paternal brother's son's son's son."
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "brother_full": [
+        "son",
+        "father"
+    ],
+    "brother_maternal": [
+        "son",
+        "father",
+        "grandfather"
+    ],
+    "brother_paternal": [
+        "son",
+        "father",
+        "brother_full"
+    ],
+    "sister_paternal": [
+        "son",
+        "father",
+        "brother_full"
+    ]
+}

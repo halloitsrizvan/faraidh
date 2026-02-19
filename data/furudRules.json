@@ -1,0 +1,21 @@
+{
+    "husband": {
+        "noChildren": "1/2",
+        "withChildren": "1/4"
+    },
+    "wife": {
+        "noChildren": "1/4",
+        "withChildren": "1/8"
+    },
+    "mother": {
+        "default": "1/3",
+        "withChildrenOrMultipleSiblings": "1/6"
+    },
+    "father": {
+        "withChildren": "1/6"
+    },
+    "daughter": {
+        "one": "1/2",
+        "multiple": "2/3"
+    }
+}
